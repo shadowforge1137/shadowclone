@@ -19,7 +19,7 @@
 ```bash
 git clone https://github.com/shadowforge1137/shadowclone.git
 cd shadowclone
-python shadowclone.py
+python shadow_clone_web.py
 ```
 
 ⚠️ Requirement: Python 3.6+ and internet connection.
